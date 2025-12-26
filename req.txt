@@ -1,0 +1,44 @@
+# Core packages
+python-dotenv
+streamlit
+pymupdf
+google-generativeai
+easyocr
+pandas
+
+crewai
+pytesseract
+pillow
+pyparsing
+tabulate
+
+# PDF processing
+Pypdf2
+pdf2image
+
+
+# Email handling
+imaplib2
+email-validator
+
+# Database
+sqlalchemy
+
+# Date/time
+pytz
+
+# Image processing
+opencv-python-headless
+numpy
+
+# Email sending
+secure-smtplib
+
+# Additional utilities
+tqdm
+
+#frontend
+fastapi
+uvicorn 
+jinja2
+python-multipart
